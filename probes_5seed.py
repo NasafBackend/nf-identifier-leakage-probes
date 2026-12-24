@@ -50,7 +50,8 @@ def disjoint(df, a, b, seed):
     return np.where(ai & bi)[0], np.where(~ai & ~bi)[0]
 
 def port_range(p):
-    p = p.astype(np.int64)
+    # NF-BoT-IoT-v2 Parquet stores ports as signed 16-bit integers; map back to 0..65535
+    p = np.mod(np.asarray(p).astype(np.int64), 65536)
     return np.where(p <= 1023, 0, np.where(p <= 49151, 1, 2))
 
 rows = []

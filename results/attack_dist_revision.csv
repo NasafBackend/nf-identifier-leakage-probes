@@ -1,0 +1,312 @@
+exp,dataset,split,seed,side,attack,count,share
+port,UNSW,port-disjoint,0,train,Benign,69222,0.9659
+port,UNSW,port-disjoint,0,train,Exploits,1102,0.0154
+port,UNSW,port-disjoint,0,train,Fuzzers,661,0.0092
+port,UNSW,port-disjoint,0,train,Generic,346,0.0048
+port,UNSW,port-disjoint,0,train,DoS,157,0.0022
+port,UNSW,port-disjoint,0,train,Reconnaissance,98,0.0014
+port,UNSW,port-disjoint,0,train,Shellcode,41,0.0006
+port,UNSW,port-disjoint,0,train,Analysis,18,0.0003
+port,UNSW,port-disjoint,0,train,Backdoor,13,0.0002
+port,UNSW,port-disjoint,0,train,Worms,7,0.0001
+port,UNSW,port-disjoint,0,eval,Benign,26961,0.9444
+port,UNSW,port-disjoint,0,eval,Reconnaissance,433,0.0152
+port,UNSW,port-disjoint,0,eval,Fuzzers,425,0.0149
+port,UNSW,port-disjoint,0,eval,Exploits,395,0.0138
+port,UNSW,port-disjoint,0,eval,DoS,100,0.0035
+port,UNSW,port-disjoint,0,eval,Generic,97,0.0034
+port,UNSW,port-disjoint,0,eval,Backdoor,59,0.0021
+port,UNSW,port-disjoint,0,eval,Analysis,40,0.0014
+port,UNSW,port-disjoint,0,eval,Shellcode,37,0.0013
+port,UNSW,port-disjoint,0,eval,Worms,1,0.0
+port,UNSW,port-disjoint,1,train,Benign,72085,0.9617
+port,UNSW,port-disjoint,1,train,Exploits,1121,0.015
+port,UNSW,port-disjoint,1,train,Reconnaissance,602,0.008
+port,UNSW,port-disjoint,1,train,Fuzzers,593,0.0079
+port,UNSW,port-disjoint,1,train,DoS,225,0.003
+port,UNSW,port-disjoint,1,train,Generic,188,0.0025
+port,UNSW,port-disjoint,1,train,Backdoor,59,0.0008
+port,UNSW,port-disjoint,1,train,Analysis,48,0.0006
+port,UNSW,port-disjoint,1,train,Shellcode,32,0.0004
+port,UNSW,port-disjoint,1,train,Worms,4,0.0001
+port,UNSW,port-disjoint,1,eval,Benign,24173,0.9569
+port,UNSW,port-disjoint,1,eval,Fuzzers,540,0.0214
+port,UNSW,port-disjoint,1,eval,Exploits,399,0.0158
+port,UNSW,port-disjoint,1,eval,DoS,55,0.0022
+port,UNSW,port-disjoint,1,eval,Generic,53,0.0021
+port,UNSW,port-disjoint,1,eval,Shellcode,32,0.0013
+port,UNSW,port-disjoint,1,eval,Backdoor,10,0.0004
+port,UNSW,port-disjoint,2,train,Benign,47072,0.9518
+port,UNSW,port-disjoint,2,train,Exploits,1083,0.0219
+port,UNSW,port-disjoint,2,train,Fuzzers,625,0.0126
+port,UNSW,port-disjoint,2,train,DoS,200,0.004
+port,UNSW,port-disjoint,2,train,Generic,175,0.0035
+port,UNSW,port-disjoint,2,train,Reconnaissance,149,0.003
+port,UNSW,port-disjoint,2,train,Analysis,68,0.0014
+port,UNSW,port-disjoint,2,train,Backdoor,46,0.0009
+port,UNSW,port-disjoint,2,train,Shellcode,31,0.0006
+port,UNSW,port-disjoint,2,train,Worms,7,0.0001
+port,UNSW,port-disjoint,2,eval,Benign,48876,0.9718
+port,UNSW,port-disjoint,2,eval,Exploits,448,0.0089
+port,UNSW,port-disjoint,2,eval,Fuzzers,439,0.0087
+port,UNSW,port-disjoint,2,eval,Reconnaissance,418,0.0083
+port,UNSW,port-disjoint,2,eval,DoS,44,0.0009
+port,UNSW,port-disjoint,2,eval,Generic,31,0.0006
+port,UNSW,port-disjoint,2,eval,Shellcode,29,0.0006
+port,UNSW,port-disjoint,2,eval,Backdoor,8,0.0002
+port,UNSW,port-disjoint,3,train,Benign,54754,0.9547
+port,UNSW,port-disjoint,3,train,Exploits,1099,0.0192
+port,UNSW,port-disjoint,3,train,Reconnaissance,582,0.0101
+port,UNSW,port-disjoint,3,train,Fuzzers,377,0.0066
+port,UNSW,port-disjoint,3,train,DoS,205,0.0036
+port,UNSW,port-disjoint,3,train,Generic,192,0.0033
+port,UNSW,port-disjoint,3,train,Analysis,56,0.001
+port,UNSW,port-disjoint,3,train,Backdoor,52,0.0009
+port,UNSW,port-disjoint,3,train,Shellcode,28,0.0005
+port,UNSW,port-disjoint,3,train,Worms,9,0.0002
+port,UNSW,port-disjoint,3,eval,Benign,40906,0.9695
+port,UNSW,port-disjoint,3,eval,Fuzzers,689,0.0163
+port,UNSW,port-disjoint,3,eval,Exploits,470,0.0111
+port,UNSW,port-disjoint,3,eval,DoS,48,0.0011
+port,UNSW,port-disjoint,3,eval,Generic,39,0.0009
+port,UNSW,port-disjoint,3,eval,Shellcode,31,0.0007
+port,UNSW,port-disjoint,3,eval,Backdoor,6,0.0001
+port,UNSW,port-disjoint,3,eval,Worms,2,0.0
+port,UNSW,port-disjoint,3,eval,Reconnaissance,1,0.0
+port,UNSW,port-disjoint,4,train,Benign,36136,0.9638
+port,UNSW,port-disjoint,4,train,Exploits,464,0.0124
+port,UNSW,port-disjoint,4,train,Reconnaissance,424,0.0113
+port,UNSW,port-disjoint,4,train,Generic,267,0.0071
+port,UNSW,port-disjoint,4,train,Fuzzers,106,0.0028
+port,UNSW,port-disjoint,4,train,DoS,55,0.0015
+port,UNSW,port-disjoint,4,train,Shellcode,35,0.0009
+port,UNSW,port-disjoint,4,train,Backdoor,7,0.0002
+port,UNSW,port-disjoint,4,train,Worms,1,0.0
+port,UNSW,port-disjoint,4,eval,Benign,59891,0.9575
+port,UNSW,port-disjoint,4,eval,Fuzzers,1018,0.0163
+port,UNSW,port-disjoint,4,eval,Exploits,994,0.0159
+port,UNSW,port-disjoint,4,eval,DoS,177,0.0028
+port,UNSW,port-disjoint,4,eval,Reconnaissance,155,0.0025
+port,UNSW,port-disjoint,4,eval,Generic,138,0.0022
+port,UNSW,port-disjoint,4,eval,Backdoor,77,0.0012
+port,UNSW,port-disjoint,4,eval,Analysis,48,0.0008
+port,UNSW,port-disjoint,4,eval,Shellcode,43,0.0007
+port,UNSW,port-disjoint,4,eval,Worms,10,0.0002
+port,BoT,port-disjoint,0,train,DDoS,47194,0.4838
+port,BoT,port-disjoint,0,train,DoS,44730,0.4586
+port,BoT,port-disjoint,0,train,Reconnaissance,5284,0.0542
+port,BoT,port-disjoint,0,train,Benign,335,0.0034
+port,BoT,port-disjoint,0,eval,Reconnaissance,2379,0.9585
+port,BoT,port-disjoint,0,eval,Benign,94,0.0379
+port,BoT,port-disjoint,0,eval,Theft,9,0.0036
+port,BoT,port-disjoint,1,train,DDoS,46990,0.4805
+port,BoT,port-disjoint,1,train,DoS,44627,0.4563
+port,BoT,port-disjoint,1,train,Reconnaissance,5783,0.0591
+port,BoT,port-disjoint,1,train,Benign,395,0.004
+port,BoT,port-disjoint,1,eval,Reconnaissance,2063,0.9645
+port,BoT,port-disjoint,1,eval,Benign,67,0.0313
+port,BoT,port-disjoint,1,eval,Theft,9,0.0042
+port,BoT,port-disjoint,2,train,Reconnaissance,2526,0.9667
+port,BoT,port-disjoint,2,train,Benign,78,0.0299
+port,BoT,port-disjoint,2,train,Theft,9,0.0034
+port,BoT,port-disjoint,2,eval,DDoS,47141,0.4817
+port,BoT,port-disjoint,2,eval,DoS,44997,0.4598
+port,BoT,port-disjoint,2,eval,Reconnaissance,5393,0.0551
+port,BoT,port-disjoint,2,eval,Benign,331,0.0034
+port,BoT,port-disjoint,3,train,DDoS,46730,0.4828
+port,BoT,port-disjoint,3,train,DoS,45102,0.4659
+port,BoT,port-disjoint,3,train,Reconnaissance,4595,0.0475
+port,BoT,port-disjoint,3,train,Benign,370,0.0038
+port,BoT,port-disjoint,3,train,Theft,2,0.0
+port,BoT,port-disjoint,3,eval,Reconnaissance,3070,0.9706
+port,BoT,port-disjoint,3,eval,Benign,86,0.0272
+port,BoT,port-disjoint,3,eval,Theft,7,0.0022
+port,BoT,port-disjoint,4,train,Reconnaissance,1986,0.974
+port,BoT,port-disjoint,4,train,Benign,47,0.0231
+port,BoT,port-disjoint,4,train,Theft,6,0.0029
+port,BoT,port-disjoint,4,eval,DDoS,46797,0.4789
+port,BoT,port-disjoint,4,eval,DoS,44794,0.4584
+port,BoT,port-disjoint,4,eval,Reconnaissance,5737,0.0587
+port,BoT,port-disjoint,4,eval,Benign,383,0.0039
+port,BoT,port-disjoint,4,eval,Theft,5,0.0001
+port,IDS,port-disjoint,0,train,Benign,59926,0.839
+port,IDS,port-disjoint,0,train,DDOS attack-HOIC,6236,0.0873
+port,IDS,port-disjoint,0,train,DoS attacks-Hulk,2386,0.0334
+port,IDS,port-disjoint,0,train,DDoS attacks-LOIC-HTTP,1300,0.0182
+port,IDS,port-disjoint,0,train,Infilteration,562,0.0079
+port,IDS,port-disjoint,0,train,SSH-Bruteforce,521,0.0073
+port,IDS,port-disjoint,0,train,DoS attacks-GoldenEye,165,0.0023
+port,IDS,port-disjoint,0,train,FTP-BruteForce,146,0.002
+port,IDS,port-disjoint,0,train,DoS attacks-SlowHTTPTest,105,0.0015
+port,IDS,port-disjoint,0,train,DoS attacks-Slowloris,49,0.0007
+port,IDS,port-disjoint,0,train,DDOS attack-LOIC-UDP,13,0.0002
+port,IDS,port-disjoint,0,train,Brute Force -Web,13,0.0002
+port,IDS,port-disjoint,0,train,Brute Force -XSS,7,0.0001
+port,IDS,port-disjoint,0,eval,Benign,27851,0.9887
+port,IDS,port-disjoint,0,eval,Bot,175,0.0062
+port,IDS,port-disjoint,0,eval,Infilteration,142,0.005
+port,IDS,port-disjoint,1,train,Benign,73127,0.9837
+port,IDS,port-disjoint,1,train,Infilteration,554,0.0075
+port,IDS,port-disjoint,1,train,SSH-Bruteforce,509,0.0068
+port,IDS,port-disjoint,1,train,Bot,145,0.002
+port,IDS,port-disjoint,1,train,Brute Force -XSS,1,0.0
+port,IDS,port-disjoint,1,eval,Benign,15049,0.5887
+port,IDS,port-disjoint,1,eval,DDOS attack-HOIC,6164,0.2411
+port,IDS,port-disjoint,1,eval,DoS attacks-Hulk,2551,0.0998
+port,IDS,port-disjoint,1,eval,DDoS attacks-LOIC-HTTP,1195,0.0468
+port,IDS,port-disjoint,1,eval,FTP-BruteForce,162,0.0063
+port,IDS,port-disjoint,1,eval,DoS attacks-GoldenEye,152,0.0059
+port,IDS,port-disjoint,1,eval,DoS attacks-SlowHTTPTest,98,0.0038
+port,IDS,port-disjoint,1,eval,Infilteration,97,0.0038
+port,IDS,port-disjoint,1,eval,DoS attacks-Slowloris,52,0.002
+port,IDS,port-disjoint,1,eval,DDOS attack-LOIC-UDP,19,0.0007
+port,IDS,port-disjoint,1,eval,Brute Force -Web,17,0.0007
+port,IDS,port-disjoint,1,eval,Brute Force -XSS,3,0.0001
+port,IDS,port-disjoint,1,eval,SQL Injection,2,0.0001
+port,IDS,port-disjoint,2,train,Benign,13433,0.9408
+port,IDS,port-disjoint,2,train,SSH-Bruteforce,556,0.0389
+port,IDS,port-disjoint,2,train,Bot,173,0.0121
+port,IDS,port-disjoint,2,train,Infilteration,117,0.0082
+port,IDS,port-disjoint,2,eval,Benign,75136,0.8718
+port,IDS,port-disjoint,2,eval,DDOS attack-HOIC,6198,0.0719
+port,IDS,port-disjoint,2,eval,DoS attacks-Hulk,2642,0.0307
+port,IDS,port-disjoint,2,eval,DDoS attacks-LOIC-HTTP,1198,0.0139
+port,IDS,port-disjoint,2,eval,Infilteration,531,0.0062
+port,IDS,port-disjoint,2,eval,FTP-BruteForce,172,0.002
+port,IDS,port-disjoint,2,eval,DoS attacks-GoldenEye,148,0.0017
+port,IDS,port-disjoint,2,eval,DoS attacks-SlowHTTPTest,88,0.001
+port,IDS,port-disjoint,2,eval,DoS attacks-Slowloris,45,0.0005
+port,IDS,port-disjoint,2,eval,Brute Force -Web,18,0.0002
+port,IDS,port-disjoint,2,eval,DDOS attack-LOIC-UDP,10,0.0001
+port,IDS,port-disjoint,2,eval,SQL Injection,2,0.0
+port,IDS,port-disjoint,2,eval,Brute Force -XSS,1,0.0
+port,IDS,port-disjoint,3,train,Benign,24534,0.6872
+port,IDS,port-disjoint,3,train,DDOS attack-HOIC,6160,0.1726
+port,IDS,port-disjoint,3,train,DoS attacks-Hulk,2579,0.0722
+port,IDS,port-disjoint,3,train,DDoS attacks-LOIC-HTTP,1216,0.0341
+port,IDS,port-disjoint,3,train,SSH-Bruteforce,562,0.0157
+port,IDS,port-disjoint,3,train,DoS attacks-GoldenEye,162,0.0045
+port,IDS,port-disjoint,3,train,FTP-BruteForce,159,0.0045
+port,IDS,port-disjoint,3,train,Infilteration,154,0.0043
+port,IDS,port-disjoint,3,train,DoS attacks-SlowHTTPTest,86,0.0024
+port,IDS,port-disjoint,3,train,DoS attacks-Slowloris,45,0.0013
+port,IDS,port-disjoint,3,train,Brute Force -Web,16,0.0004
+port,IDS,port-disjoint,3,train,DDOS attack-LOIC-UDP,12,0.0003
+port,IDS,port-disjoint,3,train,Brute Force -XSS,8,0.0002
+port,IDS,port-disjoint,3,train,SQL Injection,6,0.0002
+port,IDS,port-disjoint,3,eval,Benign,64088,0.9901
+port,IDS,port-disjoint,3,eval,Infilteration,481,0.0074
+port,IDS,port-disjoint,3,eval,Bot,163,0.0025
+port,IDS,port-disjoint,4,train,Benign,20329,0.9859
+port,IDS,port-disjoint,4,train,Bot,146,0.0071
+port,IDS,port-disjoint,4,train,Infilteration,145,0.007
+port,IDS,port-disjoint,4,eval,Benign,67739,0.8532
+port,IDS,port-disjoint,4,eval,DDOS attack-HOIC,6260,0.0789
+port,IDS,port-disjoint,4,eval,DoS attacks-Hulk,2632,0.0332
+port,IDS,port-disjoint,4,eval,DDoS attacks-LOIC-HTTP,1171,0.0147
+port,IDS,port-disjoint,4,eval,Infilteration,553,0.007
+port,IDS,port-disjoint,4,eval,SSH-Bruteforce,545,0.0069
+port,IDS,port-disjoint,4,eval,DoS attacks-GoldenEye,163,0.0021
+port,IDS,port-disjoint,4,eval,FTP-BruteForce,147,0.0019
+port,IDS,port-disjoint,4,eval,DoS attacks-SlowHTTPTest,103,0.0013
+port,IDS,port-disjoint,4,eval,DoS attacks-Slowloris,52,0.0007
+port,IDS,port-disjoint,4,eval,Brute Force -Web,10,0.0001
+port,IDS,port-disjoint,4,eval,DDOS attack-LOIC-UDP,10,0.0001
+port,IDS,port-disjoint,4,eval,Brute Force -XSS,5,0.0001
+ip,UNSW,endpoint-disjoint,0,train,Benign,40145,0.9719
+ip,UNSW,endpoint-disjoint,0,train,Exploits,476,0.0115
+ip,UNSW,endpoint-disjoint,0,train,Fuzzers,334,0.0081
+ip,UNSW,endpoint-disjoint,0,train,Reconnaissance,161,0.0039
+ip,UNSW,endpoint-disjoint,0,train,DoS,63,0.0015
+ip,UNSW,endpoint-disjoint,0,train,Generic,62,0.0015
+ip,UNSW,endpoint-disjoint,0,train,Backdoor,23,0.0006
+ip,UNSW,endpoint-disjoint,0,train,Analysis,22,0.0005
+ip,UNSW,endpoint-disjoint,0,train,Shellcode,19,0.0005
+ip,UNSW,endpoint-disjoint,0,eval,Benign,26357,0.9443
+ip,UNSW,endpoint-disjoint,0,eval,Exploits,516,0.0185
+ip,UNSW,endpoint-disjoint,0,eval,Fuzzers,352,0.0126
+ip,UNSW,endpoint-disjoint,0,eval,Generic,305,0.0109
+ip,UNSW,endpoint-disjoint,0,eval,Reconnaissance,196,0.007
+ip,UNSW,endpoint-disjoint,0,eval,DoS,89,0.0032
+ip,UNSW,endpoint-disjoint,0,eval,Analysis,39,0.0014
+ip,UNSW,endpoint-disjoint,0,eval,Backdoor,28,0.001
+ip,UNSW,endpoint-disjoint,0,eval,Shellcode,26,0.0009
+ip,UNSW,endpoint-disjoint,0,eval,Worms,3,0.0001
+ip,UNSW,endpoint-disjoint,1,train,Benign,35125,0.9798
+ip,UNSW,endpoint-disjoint,1,train,Exploits,234,0.0065
+ip,UNSW,endpoint-disjoint,1,train,Fuzzers,174,0.0049
+ip,UNSW,endpoint-disjoint,1,train,Generic,161,0.0045
+ip,UNSW,endpoint-disjoint,1,train,Reconnaissance,101,0.0028
+ip,UNSW,endpoint-disjoint,1,train,DoS,36,0.001
+ip,UNSW,endpoint-disjoint,1,train,Shellcode,9,0.0003
+ip,UNSW,endpoint-disjoint,1,train,Backdoor,4,0.0001
+ip,UNSW,endpoint-disjoint,1,train,Analysis,3,0.0001
+ip,UNSW,endpoint-disjoint,1,train,Worms,1,0.0
+ip,UNSW,endpoint-disjoint,1,eval,Benign,34341,0.9473
+ip,UNSW,endpoint-disjoint,1,eval,Exploits,709,0.0196
+ip,UNSW,endpoint-disjoint,1,eval,Fuzzers,505,0.0139
+ip,UNSW,endpoint-disjoint,1,eval,Reconnaissance,270,0.0074
+ip,UNSW,endpoint-disjoint,1,eval,Generic,216,0.006
+ip,UNSW,endpoint-disjoint,1,eval,DoS,122,0.0034
+ip,UNSW,endpoint-disjoint,1,eval,Shellcode,31,0.0009
+ip,UNSW,endpoint-disjoint,1,eval,Backdoor,29,0.0008
+ip,UNSW,endpoint-disjoint,1,eval,Analysis,25,0.0007
+ip,UNSW,endpoint-disjoint,1,eval,Worms,5,0.0001
+ip,UNSW,endpoint-disjoint,2,train,Benign,36301,0.9572
+ip,UNSW,endpoint-disjoint,2,train,Exploits,565,0.0149
+ip,UNSW,endpoint-disjoint,2,train,Fuzzers,400,0.0105
+ip,UNSW,endpoint-disjoint,2,train,Generic,303,0.008
+ip,UNSW,endpoint-disjoint,2,train,Reconnaissance,209,0.0055
+ip,UNSW,endpoint-disjoint,2,train,DoS,94,0.0025
+ip,UNSW,endpoint-disjoint,2,train,Shellcode,26,0.0007
+ip,UNSW,endpoint-disjoint,2,train,Backdoor,15,0.0004
+ip,UNSW,endpoint-disjoint,2,train,Analysis,8,0.0002
+ip,UNSW,endpoint-disjoint,2,train,Worms,3,0.0001
+ip,UNSW,endpoint-disjoint,2,eval,Benign,36109,0.9667
+ip,UNSW,endpoint-disjoint,2,eval,Exploits,395,0.0106
+ip,UNSW,endpoint-disjoint,2,eval,Generic,299,0.008
+ip,UNSW,endpoint-disjoint,2,eval,Fuzzers,246,0.0066
+ip,UNSW,endpoint-disjoint,2,eval,Reconnaissance,173,0.0046
+ip,UNSW,endpoint-disjoint,2,eval,DoS,76,0.002
+ip,UNSW,endpoint-disjoint,2,eval,Analysis,21,0.0006
+ip,UNSW,endpoint-disjoint,2,eval,Shellcode,17,0.0005
+ip,UNSW,endpoint-disjoint,2,eval,Backdoor,17,0.0005
+ip,UNSW,endpoint-disjoint,2,eval,Worms,1,0.0
+ip,UNSW,endpoint-disjoint,3,train,Benign,34282,0.9751
+ip,UNSW,endpoint-disjoint,3,train,Exploits,290,0.0082
+ip,UNSW,endpoint-disjoint,3,train,Fuzzers,188,0.0053
+ip,UNSW,endpoint-disjoint,3,train,Generic,161,0.0046
+ip,UNSW,endpoint-disjoint,3,train,Reconnaissance,108,0.0031
+ip,UNSW,endpoint-disjoint,3,train,DoS,66,0.0019
+ip,UNSW,endpoint-disjoint,3,train,Backdoor,26,0.0007
+ip,UNSW,endpoint-disjoint,3,train,Analysis,26,0.0007
+ip,UNSW,endpoint-disjoint,3,train,Shellcode,10,0.0003
+ip,UNSW,endpoint-disjoint,3,eval,Benign,34688,0.942
+ip,UNSW,endpoint-disjoint,3,eval,Exploits,719,0.0195
+ip,UNSW,endpoint-disjoint,3,eval,Fuzzers,557,0.0151
+ip,UNSW,endpoint-disjoint,3,eval,Reconnaissance,298,0.0081
+ip,UNSW,endpoint-disjoint,3,eval,Generic,256,0.007
+ip,UNSW,endpoint-disjoint,3,eval,DoS,145,0.0039
+ip,UNSW,endpoint-disjoint,3,eval,Analysis,71,0.0019
+ip,UNSW,endpoint-disjoint,3,eval,Backdoor,53,0.0014
+ip,UNSW,endpoint-disjoint,3,eval,Shellcode,31,0.0008
+ip,UNSW,endpoint-disjoint,3,eval,Worms,5,0.0001
+ip,UNSW,endpoint-disjoint,4,train,Benign,33468,0.986
+ip,UNSW,endpoint-disjoint,4,train,Exploits,174,0.0051
+ip,UNSW,endpoint-disjoint,4,train,Fuzzers,148,0.0044
+ip,UNSW,endpoint-disjoint,4,train,Reconnaissance,70,0.0021
+ip,UNSW,endpoint-disjoint,4,train,DoS,34,0.001
+ip,UNSW,endpoint-disjoint,4,train,Generic,31,0.0009
+ip,UNSW,endpoint-disjoint,4,train,Shellcode,7,0.0002
+ip,UNSW,endpoint-disjoint,4,train,Analysis,7,0.0002
+ip,UNSW,endpoint-disjoint,4,train,Backdoor,3,0.0001
+ip,UNSW,endpoint-disjoint,4,train,Worms,2,0.0001
+ip,UNSW,endpoint-disjoint,4,eval,Benign,34849,0.9252
+ip,UNSW,endpoint-disjoint,4,eval,Exploits,860,0.0228
+ip,UNSW,endpoint-disjoint,4,eval,Generic,624,0.0166
+ip,UNSW,endpoint-disjoint,4,eval,Fuzzers,585,0.0155
+ip,UNSW,endpoint-disjoint,4,eval,Reconnaissance,375,0.01
+ip,UNSW,endpoint-disjoint,4,eval,DoS,168,0.0045
+ip,UNSW,endpoint-disjoint,4,eval,Backdoor,100,0.0027
+ip,UNSW,endpoint-disjoint,4,eval,Analysis,75,0.002
+ip,UNSW,endpoint-disjoint,4,eval,Shellcode,32,0.0008

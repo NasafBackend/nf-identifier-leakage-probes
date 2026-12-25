@@ -11,9 +11,10 @@ A probe that memorizes values through target encoding falls to ROC-AUC 0.5 under
 | File | Content |
 |---|---|
 | `probes_5seed.py` | First run (R7). Memorizing probes for address, port, port range and DNS_QUERY_ID; random, source-disjoint, endpoint-disjoint and port-disjoint splits |
+| `probes_revision2.py` | Second revision run (R9). Reduced controls and TTL ablation for the port splits, DNS flows identified by port 53 or L7_PROTO, DNS splits with disjoint identifiers, address-block statistics, dataset checksums |
 | `probes_revision.py` | Revision run (R8). Generalizing probes, control variants, matched-size random splits, attack-category distributions, DNS analysis, cross-dataset port range with control |
 
-Both scripts are self-contained Kaggle cells. Every measurement uses five seeds (0 to 4); a seed changes both the stratified sample (200,000 flows per dataset, 150,000 for addresses) and the split.
+All scripts are self-contained Kaggle cells. Every measurement uses five seeds (0 to 4); a seed changes both the stratified sample (200,000 flows per dataset, 150,000 for addresses) and the split.
 
 Probe settings: smoothed target encoding with m = 10, fitted on the training part only; standardization fitted on the training part only; scikit-learn `LogisticRegression` with the L-BFGS solver, L2 penalty, C = 1, `max_iter=1000`. Infinite and missing values are set to 0. The positive class is an attack flow (`Label = 1`).
 
@@ -26,7 +27,7 @@ The datasets are not included. They are available on Kaggle:
 
 The NF-v2 datasets were published by Sarhan, Layeghy and Portmann, Mobile Networks and Applications, 2022, doi: 10.1007/s11036-021-01843-0.
 
-Note: in the NF-BoT-IoT-v2 Parquet file the port fields are stored as signed 16-bit integers, so ports above 32767 appear negative. Both scripts map them back to 0..65535. The port-range values for NF-BoT-IoT-v2 in `results_probes_5seed*.csv` were computed before this correction and are superseded by `results_revision*.csv`.
+Note: in the NF-BoT-IoT-v2 Parquet file the port fields are stored as signed 16-bit integers, so ports above 32767 appear negative. All scripts map them back to 0..65535. The port-range values for NF-BoT-IoT-v2 in `results_probes_5seed*.csv` were computed before this correction and are superseded by `results_revision*.csv`.
 
 ## Results (`results/`)
 
@@ -36,6 +37,10 @@ Note: in the NF-BoT-IoT-v2 Parquet file the port fields are stored as signed 16-
 | `results_revision.csv`, `results_revision_summary.csv` | Revision run, per seed and summary; ROC-AUC, PR-AUC, sizes and base rates of both sides |
 | `attack_dist_revision.csv` | Attack-category counts on each side of every disjoint split |
 | `dns_stats_revision.csv` | Share of flows with a DNS query by class, number of distinct identifiers |
+| `r9_results.csv`, `r9_summary.csv` | Second revision run, per seed and summary; ROC-AUC, PR-AUC, sizes, attack counts and base rates |
+| `r9_dns_indicators.csv`, `r9_dns_crosstab.csv` | DNS flows identified without DNS_QUERY_ID, compared with zero and non-zero identifiers, by class |
+| `r9_ip_blocks.csv`, `r9_ip_block_pairs.csv`, `r9_ip_concentration.csv` | Flows, attacks and hosts of every /24 and /16 address block of NF-UNSW-NB15-v2 |
+| `r9_files.csv` | File names, sizes, row counts, attack counts and SHA-256 checksums of the four input files |
 | `control_features.csv` | Fields of the three control variants (39, 38 and 31 fields) |
 
 ## How to run

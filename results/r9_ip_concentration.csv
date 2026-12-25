@@ -1,0 +1,5 @@
+side,level,n_blocks,max_24_per_block,blocks_with_attacks,flows_in_blocks_le1pct,flows_in_blocks_ge99pct,attacks_in_top_block
+src,/24,7,1,1,0.95251,0.0,1.0
+src,/16,6,2,1,0.95251,0.0,1.0
+dst,/24,8,1,1,0.00768,0.0,1.0
+dst,/16,7,2,1,0.00768,0.0,1.0
